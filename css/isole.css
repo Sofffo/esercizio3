@@ -615,3 +615,32 @@ footer p + p {
     margin-top: 1.5rem;
   }
 }
+
+/* L'hover dei link */
+a {
+  transition: color 0.2s, background-color 0.2s;
+}
+
+header nav a:hover,
+.logo a:hover {
+  color: var(--accento);
+  text-decoration: underline;
+}
+
+.briciole a:hover,
+.progetto .testo a:hover,
+.fonti a:hover,
+.tutte p a:hover,
+.isola .scopri a:hover {
+  color: var(--accento);
+}
+
+.schede a:hover,
+.isola h3 a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accento);
+  outline-offset: 2px;
+}
